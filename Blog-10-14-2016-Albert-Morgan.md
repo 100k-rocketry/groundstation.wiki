@@ -7,7 +7,7 @@ The plans for the coming week are to:
 
 # Progress
 
-Progress is going well. Our client, Dr. Squires, was very pleased with our problem statement. We are working with some underclassmen who are part of the rocketry team but not in capstone. We have already pu
+Progress is going well. Our client, Dr. Squires, was very pleased with our problem statement. Currently, we are working with the avionics team to hammer out the details of the project.
 
 # Problems
 
