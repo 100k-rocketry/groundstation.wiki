@@ -1,9 +1,9 @@
 # Plans
 
-The plans for the coming week are to discuss
+The plans for the coming week are to:
 
-1. A proposed architecture and scope for our project
-2. Collect user stories from the rest of the rocketry team
+1. discuss a proposed architecture and scope for our project
+2. collect user stories from the rest of the rocketry team
 
 # Progress
 
