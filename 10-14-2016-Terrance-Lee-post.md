@@ -1,0 +1,9 @@
+Progress# 
+This week we were able to finish our problem statement.  Do to my previous plans I had the job of redoing our abstract from when we had another group read our abstract and read it.  I also did some proofreading and had the ability to allow someone who knows nothing about computer science or rocketry read it.  They were able to understand what we were trying to get a crossed with our problem statement.  We got a general idea of what each team from the project wants from us software wise. What the teams needs and their wants.  That way we have primary and secondary objectives.
+
+Problems# 
+I personally had some issues with some prior engagements. So I wasn't able to contribute as much until late Wednesday.  That shouldn't happen again.  My teammates were great to help with that.  I had some issues with GitHub.  I haven't had to use the command line ever. I am used to using source tree but I noticed I have more control with the command line.  Keeping up with all the information of all the teams for the project is tough.  They have information that can help us understand what is good for designing the software even if we aren't working directly with them.  That's why it is good to know the verbiage of aerospace, rocketry, mechanical engineers and electrical engineers.  I don't need to know everything but I should know at least what they are speaking so that I am not asking them to explain everything every time we have a conversation. 
+
+Plans# 
+Next week we should meet a couple of more underclass men that couldn't make it to the meetings last week.  Also we hope to get a little bit more precise information from each team.  They should know more about the competition, materials, and so on that pertains to us.  I personally will be joining the AIAA by the end of this week because they are one of our main sponsors plus they are helping me get my class one certification.  Also meeting our TA for the first time next week.  
+
