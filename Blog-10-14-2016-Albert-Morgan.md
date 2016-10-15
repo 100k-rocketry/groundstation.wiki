@@ -1,6 +1,6 @@
 #Blog
 
-Albert Morgan
+Albert Morgan 
 10/14/2016
 
 ### Plans
