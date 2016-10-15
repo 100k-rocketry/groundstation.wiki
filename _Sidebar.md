@@ -1,1 +1,1 @@
-(Updates)[Updates]
+[Updates](Updates)
