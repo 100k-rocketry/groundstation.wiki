@@ -1,5 +1,5 @@
 ### Week 4: October 21, 2016
-[Albert Morgan](Blog 10 14 2016 Albert Morgan)
+[Albert Morgan](Blog 10 21 2016 Albert Morgan)
 ### Week 3: October 14, 2016
 [Albert Morgan](https://github.com/100k-rocketry/groundstation/wiki/Blog-10-14-2016-Albert-Morgan)
 
