@@ -1,4 +1,6 @@
 ### Week 4: October 21, 2016
+[Albert Morgan](Blog 10 28 2016 Albert Morgan)
+### Week 4: October 21, 2016
 [Albert Morgan](Blog 10 21 2016 Albert Morgan)  
 [Natasha Anisimova](Blog-10-21-2016-Natasha-Anisimova)  
 [Terrance Lee](Blog-10-21-2016--Terrance-Lee)  
