@@ -1,6 +1,6 @@
 ### Blog
 Albert Morgan  
-10/14/2016
+10/21/2016
 
 ### Plans
 
