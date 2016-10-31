@@ -1,7 +1,7 @@
 ### Week 5: October 28, 2016
 [Albert Morgan](Blog 10 28 2016 Albert Morgan)  
 [Natasha Anisimova](10 28 16 Blog Natasha Anisimova)  
-[Terrance Lee](10 28 2016 Blog Terrance Lee)  
+[Terrance Lee](10 28 2016  Blog Terrance Lee)  
 ### Week 4: October 21, 2016
 [Albert Morgan](Blog 10 21 2016 Albert Morgan)  
 [Natasha Anisimova](Blog-10-21-2016-Natasha-Anisimova)  
