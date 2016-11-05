@@ -1,5 +1,4 @@
-
-[Week 6](Blog 11 04 2016 Fall)
+###[Week 6](Blog 11 04 2016 Fall)
 ### Week 5: October 28, 2016
 [Albert Morgan](Blog 10 28 2016 Albert Morgan)  
 [Natasha Anisimova](10 28 16 Blog Natasha Anisimova)  
