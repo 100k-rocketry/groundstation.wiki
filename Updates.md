@@ -11,11 +11,12 @@
 ###[Week 7](Blog 11 11 2016 Fall)
 ###[Week 6](Blog 11 04 2016 Fall)
 ###[Week 5](Blog 10 28 2016 Fall)
- 
+###[Week 4](Blog 10 21 2016 Fall)
 ### Week 4: October 21, 2016
 [Albert Morgan](Blog 10 21 2016 Albert Morgan)  
 [Natasha Anisimova](Blog-10-21-2016-Natasha-Anisimova)  
-[Terrance Lee](Blog-10-21-2016--Terrance-Lee)  
+[Terrance Lee](Blog-10-21-2016--Terrance-Lee) 
+###[Week 3](Blog 10 14 2016 Fall) 
 ### Week 3: October 14, 2016
 [Albert Morgan](https://github.com/100k-rocketry/groundstation/wiki/Blog-10-14-2016-Albert-Morgan)  
 [Natasha Anisimova](https://github.com/100k-rocketry/groundstation/wiki/Blog-Entry-Natasha-Anisimova)  
