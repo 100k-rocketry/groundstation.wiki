@@ -1,1 +1,0 @@
-This last week on Monday we were able to recruit a few people to help us research. We also came up with proof of concepts, something that we would like to do every week. This will help us figure out what we need more information on. Also, we were able to confirm that we will get the protocol on how data will be sent from the ECE team.
