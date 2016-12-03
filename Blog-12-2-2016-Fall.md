@@ -35,5 +35,12 @@ Over the break, I will look more into GitHub issues to see if they would be a us
 # Lee, Terrance
 -------------------------------------
 ###Progress
+We got the design document done.  Also Al made the base for the progress report.  
+
 ###Plans
+Monday we plan to meet up to get the video done for the progress report.  
+We plan on doing some coding over the break. 
+My personal goal over the break is to learn node because I have never used it before and since that is our language for everything I figure it would be good to know how to use it.
+
 ###Problems
+The design document took longer to finish than expected.  Even though we had two weeks to do it.  After reading it over the holiday many times it was still confusing and it seemed that we had many questions that never got quite answered.  To prevent this we should probably meet up and have a group work session on documents, code, or whatever at least once a week where we are just working on the what needs to be done together in the same room. That way if things change or if we have questions we can solve them with each other. Also we are knocking a big chunk out right there with each other.
