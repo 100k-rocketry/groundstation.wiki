@@ -20,11 +20,13 @@ Additionally, this will allow us to reuse some of the pieces for later presentat
 ### Progress
 This week we finished the design document.
 We've created the framework of our presentation, but we haven't started recording anything yet.
+The bones of our presentation has been created, but much of the content remains to be filled in.
 
 ### Problems
 We only finished the design document at the last minute, which lead to some difficulties.
 If you ever find yourself in a situation where you are making GitHub commits before you have had your coffee, something has gone terribly, terribly, wrong.
 In order to prevent this in the future, I believe our team should institute a rigid internal timeline that ensures that work isn't being done hours before our deadlines.
+Over the break, I will look more into GitHub issues to see if they would be a useful tool for this kind of thing.
 
 # Lee, Terrance
 -------------------------------------
