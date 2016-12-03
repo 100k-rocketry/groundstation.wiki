@@ -24,7 +24,7 @@ We've created the framework of our presentation, but we haven't started recordin
 ### Problems
 We only finished the design document at the last minute, which lead to some difficulties.
 If you ever find yourself in a situation where you are making GitHub commits before you have had your coffee, something has gone terribly, terribly, wrong.
-
+In order to prevent this in the future, I believe our team should institute a rigid internal timeline that ensures that work isn't being done hours before our deadlines.
 
 # Lee, Terrance
 -------------------------------------
