@@ -1,3 +1,14 @@
+# Anisimova, Natasha
+-------------------------------------
+###Progress
+Al wrote some code over break. I researched a bit more about the details of the user interface that we are trying to create. Unfortunately, I did not get as much as I wanted to over break.
+
+###Plans
+We hope to meet up with the rest of the team soon just to find out where everyone is since we last met and make sure that we are all on track. Also, I plan on working on the code and getting the images for the buttons we will have for the buttons and dials we will be using.
+
+###Problems
+Snow days have set us behind in meeting with the entire team but we will have a chance to meet up with them this next Tuesday.
+
 # Lee, Terrance
 -------------------------------------
 ###Progress
