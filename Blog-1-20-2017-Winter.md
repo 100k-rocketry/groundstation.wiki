@@ -28,3 +28,4 @@ We need to communicate with the ECE team to figure out what that is going to be.
 Additionally, we should be getting some hardware this week that will allow us to run our software on its target platform.
 
 ###Problems
+No problems with the software this week. Despite class being canceled on Monday, we managed to have our weekly meeting with everyone there on Tuesday. Scheduling my upcoming wedding around the launch might involve some low-margin-of-error travel plans, but I believe it will work out.
