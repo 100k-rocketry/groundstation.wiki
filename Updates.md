@@ -3,23 +3,16 @@
 
 # Winter 2017 
 -------------------------------------------------------------------------------
-###[Week 1](Blog 1 13 2017 Winter)
+###[Week 2](Blog 2017 1 20 Winter)
+###[Week 1](Blog 2017 1 13 Winter)
 
 # Fall 2016
 -------------------------------------------------------------------------------
-###[Week 10](Blog 12 2 2016 Fall)
-###[Week 9](Blog 11 25 2016 Fall)
-###[Week 8](Blog 11 18 2016 Fall)
-###[Week 7](Blog 11 11 2016 Fall)
-###[Week 6](Blog 11 04 2016 Fall)
-###[Week 5](Blog 10 28 2016 Fall)
-###[Week 4](Blog 10 21 2016 Fall)
-### Week 4: October 21, 2016
-[Albert Morgan](Blog 10 21 2016 Albert Morgan)  
-[Natasha Anisimova](Blog-10-21-2016-Natasha-Anisimova)  
-[Terrance Lee](Blog-10-21-2016--Terrance-Lee) 
-###[Week 3](Blog 10 14 2016 Fall) 
-### Week 3: October 14, 2016
-[Albert Morgan](https://github.com/100k-rocketry/groundstation/wiki/Blog-10-14-2016-Albert-Morgan)  
-[Natasha Anisimova](https://github.com/100k-rocketry/groundstation/wiki/Blog-Entry-Natasha-Anisimova)  
-[Terrance Lee](https://github.com/100k-rocketry/groundstation/wiki/10-14-2016-Terrance-Lee-post)
+###[Week 10](Blog 2016 12 2 Fall)
+###[Week 9](Blog 2016 11 25 Fall)
+###[Week 8](Blog 2016 11 18 Fall)
+###[Week 7](Blog 2016 11 11 Fall)
+###[Week 6](Blog 2016 11 04 Fall)
+###[Week 5](Blog 2016 10 28 Fall)
+###[Week 4](Blog 2016 10 21 Fall)
+###[Week 3](Blog 2016 10 14 Fall)
