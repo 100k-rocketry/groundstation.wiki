@@ -1,10 +1,13 @@
 # Anisimova, Natasha
 -------------------------------------
 ###Progress
+We were finally able to meet with the rest of the team this Tuesday and schedule a regular meeting time with the TA. We also now have a solid launch rail group that will be working with us for the rest of the project.
 
 ###Plans
+Currently working on getting a complete 3D model of the rocket from the rest of the team. Some parts are still being changed. Continue working on scaling the 3D environment for the web user interface.
 
 ###Problems
+I had a family emergency come up this week. It involved me being away from the university for a few days.
 
 # Lee, Terrance
 -------------------------------------
