@@ -12,10 +12,11 @@ I had a family emergency come up this week. It involved me being away from the u
 # Lee, Terrance
 -------------------------------------
 ###Progress
-
+We met with the rest of the team to get updated and we had our updated meeting with John Dodge our TA.  We were able to get some feedback about our video and last report.  I was able to speak to both Instructors about how we are doing in our project.  I was able to get us a Raspberry PI so that we can test on from Mr. McGrath.  
 ###Plans
-
+We have a laptop computer that we are getting on Tuesday to use for testing. After speaking with Al he suggested to ask Mr. McGrath for another Raspberry PI because he had a great Idea for testing it and the computer in one place.  A type of Endurance testing to make sure if works the program will work for hours.
 ###Problems
+The main problem this week was the holiday.  Almost all of our meetings are on Monday and changing schedules to make meetings to fit around each others schedule so that we could meet with each other and the TA as well with the High Altitude group was very difficult.
 
 # Morgan, Albert
 -------------------------------------
