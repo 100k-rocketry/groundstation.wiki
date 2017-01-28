@@ -9,10 +9,13 @@
 # Lee, Terrance
 -------------------------------------
 ###Progress
+This week we got some actually code working where the client can connect to the server.  AL did that part.  I was able to get us a Laptop for testing as well as another Raspberry PI.  Also I have contacted the Avionics ECE team.  They are supposed to be emailing me the protocol for all the components of what the rocket sensors are going to be sending back and the times.  
 
 ###Plans
+Since we have a Laptop and a second Raspberry PI we are can test parts of the software as we build it to see how robust it really is.  Code then test.  Code then test.  That way we if find a bug we can find it early then later in the program.
 
 ###Problems
+I am having an issue with getting the protocol from the ECE team.  They said they were going to give it to me on Thursday but they did not send it to me.  Luckly I know most of them from being an ECE previously so I was able to ask for it.  Hopefully if I do not get it tonight I can get it this weekend.  
 
 # Morgan, Albert
 -------------------------------------
