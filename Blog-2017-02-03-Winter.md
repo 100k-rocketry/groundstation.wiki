@@ -23,7 +23,13 @@ I believe that their was a problem with One Note.  We got an Email from Dr. Wint
 # Morgan, Albert
 -------------------------------------
 ###Progress
+This week we made some changes to the JSON format and how the data will be logged.
+Originally, we intended to log using a JSON format, because we were converting the data to JSON anyway, and storing it as JSON will make it easy to load.
+However, storing the data as JSON creates problems with terminating characters not being present if the program shuts down mid-operations.
+Storing the data as comma-separated values instead will maintain the integrity of the log even in the event of an unscheduled shutdown and make it easy for people to load into programs such as Microsoft Excel.
 
 ###Plans
+We got the protocol from the ECE team late last week, so we plan on implementing that soon. Additionally, we finally got a bunch of class related non-code work, such as selecting a team captain, creating a One Note document, and sending team information to the expo organizers.
 
 ###Problems
+We had a problem testing the web server on the university Wi-Fi because internal connections are blocked. I believe the simplest way to get around this is to broadcast our own Wi-Fi network to test on. This will be a better solution, anyway, because the final product is designed to run on an isolated Wi-Fi network. This does mean, however, that I will have to haul around more equipment on Mondays, when our team meets.
