@@ -9,10 +9,13 @@
 # Lee, Terrance
 -------------------------------------
 ###Progress
+Al and I have been playing around with logging. We got some more specifics with how the packets are coming in from the rocket but not really which order they are coming in from the EE team.  They will not know until they turn on the radio.  I found a basic template to help with the logging conversion from JSON to CSV but for some reason it was setup wrong.  So Al and I came up with a much simpler way to do this.  I also spoke to my old networking teacher about an issue that we may come across because how the EEs have the radio receiving.  They have one receiver for both stages so we receive one packet from one stage then the next.  If one stage blows up or crashes or stops transmitting if we do not prepare a code in there that after a certain amount of time doesn't receive that packet to move on and keep collecting the packets it will just sit there waiting.  
 
 ###Plans
+I want to look more into how to setup if a stage stops transmitting.  Also work on updating our paperwork that needs to be done.  I have a midterm on Monday so I will have to do my updates after that.  I want to have them done by Wednesday so if there are any mistakes I have plenty of time to fix them.
 
 ###Problems
+The only real issue was with One note but that is because I am not an expert with the online one and also I have not used one note in a while.  I think my issues is that I just have not used it in a while and have to get back in the flow of it. My issue was get used to where stuff was and forgetting little things. Besides that nothing really major on the coding side so far.  
 
 # Morgan, Albert
 -------------------------------------
