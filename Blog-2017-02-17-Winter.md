@@ -1,10 +1,13 @@
 # Anisimova, Natasha
 -------------------------------------
 ###Progress
+The tables are now updating each time a packet is sent. We have a test launch in March so we will get plenty of data to test with once that happens and see if we have any hiccups in our code. Revisions were made to the technical and design document. We also created a powerpoint presentation with our progress thus far. OneNote is currently holding all the revisions and brief biographies about all the team members.
 
 ###Plans
+I will be adding another table for the second set of telemetry packets we will be receiving for the rocket. It will be easier to read if it is split up that way. Also, I am planning on asking the Rocketry Team if they would like only certain variables displayed because currently the amount of information we have clutters the screen. It may be useful for the test launch though to ensure everything is working properly.
 
 ###Problems
+The propulsion team has not heard back from the airport about testing there. Unfortunately, this may mess with the test launch dates. We can still use data from previous launches if needed.
 
 # Lee, Terrance
 -------------------------------------
