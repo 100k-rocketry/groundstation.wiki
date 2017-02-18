@@ -23,7 +23,14 @@ I accidentally go my days mixed up and showed up to recording of the presentatio
 # Morgan, Albert
 -------------------------------------
 ###Progress
-
+This week we got the Raspberry Pi set up, but had a couple of hang-ups.
+It can be hard to find a place with a screen on campus to hook the Raspberry Pi up to.
+We tried LINC, where they have some really nice-looking tables with TVs and video hook-ups,
+but most of the equipment there is broken.
+We got the Raspberry Pi hooked up to the projected in KEC 1003,
+but I didn't want to type my ONID password in front of everybody, so I wasn't able to hook up the Raspberry Pi to the wifi and download the software we need, but it should work (in theory). 
 ###Plans
-
+This week I'm going to finish configuring the Raspberry Pi as well as finish one of the critical components that still need to get done: the telemetry protocol parser. Now that we have the protocol from the ECE team, we can actually implement it and start really testing the software.
 ###Problems
+Some schedule conflicts made it hard to get the presentation done, but we should be able to get it done on time.
+Other than the Raspberry Pi issues outlined above, there were no other major issues.
