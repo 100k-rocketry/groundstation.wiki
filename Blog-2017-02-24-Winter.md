@@ -20,7 +20,10 @@ The main problem that I am having is I am not fluent with Linux at all so I am t
 # Morgan, Albert
 -------------------------------------
 ###Progress
+This week we got the Raspberry Pi set up in headless mode so that we can SSH into it without hooking it up to a keyboard or monitor. This will help our development efforts considerably, because finding a place to plug in the Raspberry Pi to work on it can be difficult. I also assisted Natasha in decoding some elevation data we can use for the 3D visualization of our launch site.
 
 ###Plans
+Now that the Raspberry Pi is set up, this week I plan on finishing getting the USB library up and running as well as implementing the telemetry protocol. Now that we've figured out how to configure the Raspberry Pi, we can set up one of them as a "telemetry mocker" to feed fake data to either the other Raspberry Pi or our PCs running the server.
 
 ###Problems
+Getting the Raspberry Pi set up in headless mode with limited access to a display was a challenge, but there were no other major problems this week.
