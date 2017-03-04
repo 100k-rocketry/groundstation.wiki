@@ -9,10 +9,13 @@
 # Lee, Terrance
 -------------------------------------
 ###Progress
+While working on the recovery part of the server if it crashes we were going to have two separate issues one if we lose power and it reboots.  With Linux the setup we should be able to do it in one set of code the way the reboot code is.  Whether the we lose power or the server crashes it should follow this same code.  
 
 ###Plans
+I am going to boot up or server and try to start testing as much code as possible on the Linux machine that Mr. McGrath gave us.  That way we can see how this is going to work since Linux is the operating system we are using and we will be able to see more errors that we might not see on a windows machine.  Hopefully also we can get this machine to be our main machine instead of having pieces working on everybody's computer.  This way we can see the software coming together in one piece.
 
 ###Problems
+I was not able to test both this reboot code and our node start code at the same time because of my windows machine.  
 
 # Morgan, Albert
 -------------------------------------
