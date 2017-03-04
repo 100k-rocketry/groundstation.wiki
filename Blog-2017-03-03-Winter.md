@@ -1,10 +1,14 @@
+![](file:///C:/Users/liquidsilver/Desktop/Logo.jpg)
 # Anisimova, Natasha
 -------------------------------------
 ###Progress
+We now have a final design of the patch for our entire team. A final design of the t-shirt logo is going to be up soon as well. Now that we have the magnetometer with the GPS, gyroscope, and accelerometter we have to finalize everything with the ECE Team. Unfortunately things have been going back and forth about what is going to be happening. Floats or integer values and how they will be manipulated before they are stored to make sure we are able to get the most out of the data. Until all of that is finalized I can not make changes to fit with the data entirely. Currently I have terrain data working for Oregon at a high definition.  
 
 ###Plans
+While waiting for the ECE team to finalize everything, I may work on optimizing the code that I currently have for the WebGL and the layout of the website. Since there is a sustain-er and booster, data will be provided for both but they will not have exactly the same protocols.
 
 ###Problems
+The main  problem is that the communication protocol is not staying consistent.
 
 # Lee, Terrance
 -------------------------------------
