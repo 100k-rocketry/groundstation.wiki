@@ -9,10 +9,13 @@
 # Lee, Terrance
 -------------------------------------
 ###Progress
+I got the Linux computer booted up.  I got the reboot etc/inittab working but Al and I were talking about the Upstart portion of this section.  I need to figure out how to reconfigure this portion as well so that if it crashes it restarts properly.
 
 ###Plans
+I have been and continue into this weekend researching Upstart of Linux.  I have to make sure that I have it correct.  
 
 ###Problems
+The problem with Upstart is that if I mess it up it can cause issues that may cause problems that I may not understand especially since I am a novice with Linux.  I have been leaning on my friends that are better at Linux than I am for help and questions.  The good thing is that I am really enjoying doing this part because Linux is a lot more flexible than Windows. 
 
 # Morgan, Albert
 -------------------------------------
