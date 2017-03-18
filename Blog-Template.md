@@ -1,23 +1,23 @@
 # Anisimova, Natasha
 -------------------------------------
-###Progress
+### Progress
 
-###Plans
+### Plans
 
-###Problems
+### Problems
 
 # Lee, Terrance
 -------------------------------------
-###Progress
+### Progress
 
-###Plans
+### Plans
 
-###Problems
+### Problems
 
 # Morgan, Albert
 -------------------------------------
-###Progress
+### Progress
 
-###Plans
+### Plans
 
-###Problems
+### Problems
