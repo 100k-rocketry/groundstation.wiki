@@ -5,7 +5,7 @@
 -------------------------------------------------------------------------------
 ### [Test link](https://google.com)
 
-### [Week 9](Blog 2017 03 10 Winter)
+### [Week 9](Blog-2017-03-10-Winter)
 ### [Week 8](Blog 2017 03 03 Winter)
 ### [Week 7](Blog 2017 02 24 Winter)
 ### [Week 6](Blog 2017 02 17 Winter)
