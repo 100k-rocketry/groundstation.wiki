@@ -1,6 +1,6 @@
 # Anisimova, Natasha
 -------------------------------------
-###Progress
+### Progress
 Al wrote some code over break. I researched a bit more about the details of the user interface that we are trying to create. Unfortunately, I did not get as much as I wanted to over break.
 
 ###Plans
