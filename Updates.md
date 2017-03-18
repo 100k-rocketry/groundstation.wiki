@@ -13,11 +13,11 @@
 
 # Fall 2016
 -------------------------------------------------------------------------------
-###[Week 10](Blog-2016-12-02-Fall)
-###[Week 9](Blog-2016-11-25-Fall)
-###[Week 8](Blog-2016-11-18-Fall)
-###[Week 7](Blog-2016-11-11-Fall)
-###[Week 6](Blog-2016-11-04-Fall)
-###[Week 5](Blog-2016-10-28-Fall)
-###[Week 4](Blog-2016-10-21-Fall)
-###[Week 3](Blog-2016-10-14-Fall)
+### [Week 10](Blog-2016-12-02-Fall)
+### [Week 9](Blog-2016-11-25-Fall)
+### [Week 8](Blog-2016-11-18-Fall)
+### [Week 7](Blog-2016-11-11-Fall)
+### [Week 6](Blog-2016-11-04-Fall)
+### [Week 5](Blog-2016-10-28-Fall)
+### [Week 4](Blog-2016-10-21-Fall)
+### [Week 3](Blog-2016-10-14-Fall)
