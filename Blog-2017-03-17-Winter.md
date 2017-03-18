@@ -8,8 +8,7 @@
 
 # Lee, Terrance
 -------------------------------------
-"### 
-Progress"
+###Progress
 On the code side I have been trying to learn how Upstart works but Al told me that Raspberry Pi actually needs SystemD.  
 We got the first draft of the poster done as well.
 
