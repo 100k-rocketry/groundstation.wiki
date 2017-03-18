@@ -12,15 +12,16 @@ I have been away this whole week for a conference in Atlanta, Georgia for my oth
 -------------------------------------
 ### Progress
 On the code side I have been trying to learn how Upstart works but Al told me that Raspberry Pi actually needs SystemD.  
-We got the first draft of the poster done as well.
+We got the first draft of the poster done as well. I also have started some research on the live line graph visualization.  
+I am looking into several ways of doing it.  
 
 ### Plans
 
-I have setup time with my friends at the Linux User group to help me with any issues with SystemD I might have.  It seems a lot of them know about it.  I plan on getting the individual progress report this weekend as well as any new slides that I need to add to my part our presentation.  
+I have setup time with my friends at the Linux User group to help me with any issues with SystemD I might have.  It seems a lot of them know about it.  I plan on getting the individual progress report this weekend as well as any new slides that I need to add to my part our presentation.  With the Live Line graph I hope to get some work done on that over the break.  It shouldn't take to long.
 
 ### Problems
 
-With having my friends about SystemD is that I can't get help until Spring term but I can learn as much as I can on my own though. Learn, Code, and Test.  That's how you get better.
+With having my friends about SystemD is that I can't get help until Spring term but I can learn as much as I can on my own though. Learn, Code, and Test.  That's how you get better.  With the live line graph the only issue is that we accidentally forgot about it because we were concerned about more pressing issues. Making one shouldn't be to difficult to be honest but I have to put coding off to spring break because of this coming week.   
 
 # Morgan, Albert
 -------------------------------------
