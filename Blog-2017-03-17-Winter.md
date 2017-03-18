@@ -23,7 +23,10 @@ With having my friends about SystemD is that I can't get help until Spring term 
 # Morgan, Albert
 -------------------------------------
 ### Progress
+This week we worked out some issues with the communications with the ECE team. The data is going to be sent over USB, which isn't changing, but it turns out that the device that is sending the telemetry is using the Abstract Control Model protocol, which allows the host (the Raspberry Pi) to treat the device as a serial device. This actually makes our jobs much easier, because it eliminates the headache of worrying about identifying USB devices or figuring out which endpoint to connect to (USB devices can have multiple "endpoints", which allow for multiple streams of data to be sent/received over one connection).
 
 ### Plans
+I just barely got the migration to treating the external device as a serial device instead of a USB device finished, so the next step is to thoroughly test that new code. Additionally, we need some code to poll the serial device and check if something is connected. When that is done, I hope to lend a hand with the frontend to get the 3D visualization finished. 
 
 ### Problems
+The only problems this week (switch from USB to serial protocol) turned out to be blessings in disguises, so no problems.
