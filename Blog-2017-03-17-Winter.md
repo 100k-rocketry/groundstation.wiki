@@ -29,4 +29,4 @@ This week we worked out some issues with the communications with the ECE team. T
 I just barely got the migration to treating the external device as a serial device instead of a USB device finished, so the next step is to thoroughly test that new code. Additionally, we need some code to poll the serial device and check if something is connected. When that is done, I hope to lend a hand with the frontend to get the 3D visualization finished. 
 
 ### Problems
-The only problems this week (switch from USB to serial protocol) turned out to be blessings in disguises, so no problems.
+GitHub changed their markdown engine three days ago, and I just noticed it today while doing the blog post. We had to fix a lot of formatting to ensure that it meets the new, stricter, standards. It didn't take long, though, and was more of an annoyance.
