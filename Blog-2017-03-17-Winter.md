@@ -1,10 +1,12 @@
 # Anisimova, Natasha
 -------------------------------------
 ### Progress
+Got the new high resolution data for the height map.
 
 ### Plans
 
 ### Problems
+I have been away this whole week for a conference in Atlanta, Georgia for my other major. I notified my team and professors in advance.
 
 # Lee, Terrance
 -------------------------------------
