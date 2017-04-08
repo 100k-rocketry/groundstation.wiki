@@ -1,10 +1,13 @@
 # Anisimova, Natasha
 -------------------------------------
 ### Progress
+Now that we have the height map and Al was able to get an image out of the .xtr file, I was able to get a 3D model of the terrain around Spaceport America. Scaling is now our biggest concern.  
 
 ### Plans
+For this next week I need to figure out the scale and load the terrain into the webpage. Colorizing it would be good as well. The Avionics and Recovery Team want to do an integration test soon as well so we need to keep that in mind.
 
 ### Problems
+Figuring out the longitude and latitude scale compared to miles for the model. It seems like the 3D model is skewed a bit. The east and west were elongated slightly. The webpage needs to be re-organized as well. Having the 3D terrain be the first thing that a person sees would be ideal.
 
 # Lee, Terrance
 -------------------------------------
