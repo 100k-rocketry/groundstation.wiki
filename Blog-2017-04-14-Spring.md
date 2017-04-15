@@ -9,10 +9,13 @@
 # Lee, Terrance
 -------------------------------------
 ### Progress
+This week I switched what type of live line graph I was going to use for our demo.  The one I found was much simpler.  I also spoke to my old network instructor Ben Brewster about how we should go about receiving the call from the sensor whether we would have to setup a network on the graph code or with the through the packet code itself.  He explain both ways and suggested that on the website that we would use would need a simple ajax call and just build the graph in html with the javascript.  I tested his idea with another dynamic javascript setup I had an it works. 
 
 ### Plans
+I want to have a dynamic graph built by the end of next week and we should be ready to integrate with the log that Al built for the expo.  
 
 ### Problems
+The only real problem I am having is finding enough time to be honest.  I wanted to get the graph done by this weekend but I have so much homework that needs to be done first that is why I have to push it back to the end of this week.  I should be able to get it done before then but I just don't want to say it will be done and it is not.
 
 # Morgan, Albert
 -------------------------------------
