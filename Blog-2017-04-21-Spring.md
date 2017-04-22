@@ -1,10 +1,13 @@
 # Anisimova, Natasha
 -------------------------------------
 ### Progress
+We reviewed our poster with Team 24 this week. We got a good idea of what they were doing and some constructive feedback for our own poster. Everything seems to be wrapping up. The website was split up into something that was more useful instead of being all on one page. 
 
 ### Plans
+This weekend we are planning on meeting up with the Avionics team and integrate our work with theirs. I also hope to make the interface a little bit more intuitive, add some more controls and an actual rocket.
 
 ### Problems
+I do not have the Arduino so I can only see the data being mocked when with the rest of the team. There is a problem with the table not updating when the user goes to a different part of the website. When the user goes back to the table it is empty. It just starts displaying data from the second that the user goes back to the table, none of the previous data. 
 
 # Lee, Terrance
 -------------------------------------
