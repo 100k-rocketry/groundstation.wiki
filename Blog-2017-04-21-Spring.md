@@ -12,10 +12,13 @@ I do not have the Arduino so I can only see the data being mocked when with the 
 # Lee, Terrance
 -------------------------------------
 ### Progress
+I was able to finally get the 2D Dynamic line graph code I made working on a website that I made working.  The time and altitude adjusts to real time of the data during the rocket flight.  We also reviewed and had our poster reviewed of group 24 this week as well.
 
 ### Plans
+We have integration with the electronic team on Saturday.  Update our poster and have Dr. Squires to take a look at it.  If she approves have the final sent in. Clean up any issues before the code freeze that is coming up.  If I finish my part early help my anyone in my group so that we can all finish before the freeze.
 
 ### Problems
+The issue this week a simple script src issue.  I was so busy with other homework this week that I missed this simple error.  
 
 # Morgan, Albert
 -------------------------------------
