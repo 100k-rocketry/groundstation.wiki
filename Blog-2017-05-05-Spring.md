@@ -1,10 +1,13 @@
 # Anisimova, Natasha
 -------------------------------------
 ### Progress
+We had a bunch of new requirements that came up out of nowhere. We designed our software to visual and present data, not send anything back the other way. 
 
 ### Plans
+This weekend is a huge test launch that most of the HART team will be attending. All the computer scientists in our sub team will be there. I am currently torn between working on the new requirements after code freeze or continuing on with the 3D visualization. Either way, work will continue. Lights and displays on the groundstation (the box full of hardware) is now being integrated.
 
 ### Problems
+Huge last-minute changes due to new requirements for locating the rocket. We will be controlling the launch button which requires taking security measures into account. We had designed our software to take lots of data in and be able to handle that in any way, not send data anywhere. 
 
 # Lee, Terrance
 -------------------------------------
