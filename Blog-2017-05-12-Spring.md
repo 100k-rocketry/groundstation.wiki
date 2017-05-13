@@ -1,10 +1,13 @@
 # Anisimova, Natasha
 -------------------------------------
 ### Progress
+We went to Brothers, Oregon last week. Unfortunately we were unable to launch due to a number of reasons. Thankfully none of it had to do with errors with the software.
 
 ### Plans
+We got the correct equation for converting the GPS minutes, seconds, into decimals. We now hope to successfully test launch as long as nothing else goes wrong with the power supply.
 
 ### Problems
+There were a number of problems that happened with the Avionics Team, as well as weather. There were high winds earlier in the day and even snow. Later in the day the skies cleared though but the team found other errors. One thing I noticed was that the GPS longitude and latitude were being passed as minutes and seconds instead of decimal values like we were expecting.
 
 # Lee, Terrance
 -------------------------------------
