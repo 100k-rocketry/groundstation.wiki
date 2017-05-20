@@ -9,10 +9,13 @@
 # Lee, Terrance
 -------------------------------------
 ### Progress
+We had Expo today.  During Expo we used the Demo from a few weeks ago when our team launched just the sustainer.   This whole week was make sure our Demo for Expo worked properly as well as anything else we need to get ready for our test launch tomorrow at brothers with the ECEs. 
 
 ### Plans
+Test the whole system tomorrow with our final test launch at Brothers.  Hopefully the everything goes off well and we will only have minor things to fix before the main competition in June.  
 
 ### Problems
+No Main Issues besides getting ready for Expo and the launch at the same time.  It just takes time a effort then what is expected but hey that is called life.  
 
 # Morgan, Albert
 -------------------------------------
