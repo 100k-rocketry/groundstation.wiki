@@ -1,10 +1,13 @@
 # Anisimova, Natasha
 -------------------------------------
 ### Progress
+We had successful day at expo. Our whole team was there and we got a lot of traffic.
 
 ### Plans
+We plan on doing another test launch tomorrow morning.
 
 ### Problems
+We hope that everything goes smoothly this test launch with everything that we have learned so far.
 
 # Lee, Terrance
 -------------------------------------
