@@ -54,4 +54,4 @@ We have developed a system where we run the avionics firmware on a slightly diff
 so we can view some results over the serial terminal.
 
 ### Answers to Questions
-# If you were to redo the project from Fall term, what would you tell yourself?
+#### If you were to redo the project from Fall term, what would you tell yourself?
