@@ -42,7 +42,16 @@ For next year, I think that if they could have a live version of this website ap
 # Morgan, Albert
 -------------------------------------
 ### Progress
+This week I helped Scott create a unit testing framework for the Avionics firmware.
+Hopefully this will make the ECE team's code much more stable.
 
 ### Plans
+I will continue to work with the ECE team for as long as I can to ensure that their code is as good as it can be.
 
 ### Problems
+Writing unit tests for embedded code is hard. You can't just call printf when something goes wrong and check the output.
+We have developed a system where we run the avionics firmware on a slightly different device that has a serial connection
+so we can view some results over the serial terminal.
+
+### Answers to Questions
+# If you were to redo the project from Fall term, what would you tell yourself?
