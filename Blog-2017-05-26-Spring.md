@@ -34,10 +34,35 @@ For next year, I think that if they could have a live version of this website ap
 # Lee, Terrance
 -------------------------------------
 ### Progress
-
+We had out launch this past weekend and we were able to fine the booster with the data that was collected from the gps.
+  
 ### Plans
+Due to some issues with the GPS having to correct itself in mid-flight after apogee and some other issues. We are working with the EE Team to help with their GPS and some of their other code to make sure it is working properly before competition. 
 
 ### Problems
+Right before the flight the Sustainer went through all the stages and put itself into low power mode which stop sending us a signal, because of that we didn't get any data back from it. 
+
+### Answers to Questions
+#### If you were to redo the project from Fall term, what would you tell yourself?
+Make sure all the software and/or coding is what the client and sub-teams is what is wanted and need.  Also check with all sub-teams to see if there is any coding that they are going to be doing later on to see what their overall goal or plan is for it.  We maybe able to help with the planing for it. 
+
+#### What's the biggest skill you've learned?
+The biggest skill I learned was to work with other types of engineers outside of computer science and learning from them.  Being in a multidisciplinary project goes a long way especially for me.  Learning the mechanical and the electrical components of rocketry no matter how large or small will go a long way in my career, working in Aerospace.
+ 
+#### What skills do you see yourself using in the future?
+Honestly the skill I see myself using more in the future is adaptability.  The reason why I do not put a technical skill here is because of the fact technical skills depend on what you are doing.  One day it may be C or node or openGL but if you are adaptable you can be able to adjust and use these technical components to your liking. 
+
+#### What did you like about the project, and what did you not?
+I loved that we were doing software for a rocket. Space and flight is my passion and I did not care what it was as long as I had a part in it.  What I honestly did not like was how it felt like it was the Mechanical Engineers and the rest.  I felt like even if we were not there they would not even care. 
+
+#### What did you learn from your teammates?
+I learned it takes a whole team to get a project this size done.  For example Al and I are not artistic at all and if it was not for Natasha our software would of looked like a table and a graph.  It probably would not have looked as beautiful as it did.  Also both of them taught me a lot about myself personally how to grow up.  I can act like a child sometimes but I learned when to be more professional and when I can be a child. 
+
+#### If you were the client for this project, would you be satisfied with the work done?
+I would be more than satisfied with this project.  We not only are able to fine both stages of the rocket but we allow all the sub-teams to hook up to WiFi so that they do not have to have one computer to see what is going during flight.  This has been a problem in the past.  We tested this at the test launch and 10 plus devices can hook up but we know more can do it.  We will stress test before the competition for 30 plus. 
+
+#### If your project were to be continued next year, what do you think needs to be working on?
+If the EE can get the electronics working for full control of the rocket which includes separation of the stages, re-ignition, and launching of the parachutes.  With this happening we can upgrade the 2D graph so that it let mark when these events happen.  Also with the 3D Map we can show the separation of the stages as well. 
 
 # Morgan, Albert
 -------------------------------------
